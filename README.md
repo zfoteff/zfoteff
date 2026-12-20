@@ -1,8 +1,13 @@
 <div align="center">
-<h1></h1>Welcome to My Page!</h1>
+<h1>Welcome to My Page!</h1>  
+  
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/zachary-foteff/)](https://www.linkedin.com/in/zachary-foteff/)
+
 </div>
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/zachary-foteff/)](https://www.linkedin.com/in/zachary-foteff/)
+My name is Zac Foteff. I am a graduate of Gonzaga University with a B.S. in Computer Science, and full-time software engineer. I have 6 years of experience professionally working at Kroger as a software engineer, and most recently at OneApp Inc. as a technical lead for the next-gen rental platform being released nation-wide!
+
+Here is a list of the tech and software I have experience with:  
 
 ![Python3](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![OCaml](https://img.shields.io/badge/-OCaml-9e9685?style=flat&logo=ocaml&logoColor=de9b00)
@@ -18,18 +23,10 @@
 ![Windows](https://img.shields.io/badge/-Windows-007bff?style=flat-square&logo=windows&logoColor=green)
 ![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux&logoColor=ffcc00)
 
-Hi, my name is Zac Foteff. I am a graduate of Gonzaga University with a B.S. in Computer Science, and full-time software engineer at Kroger Technology. 
+Big projects I've completed include:
+- Senior design project for [Greater Spokane Inc.](https://greaterspokane.org). Myself and 3 other students created a web application that consumes economic data and visualizes it in a digestible format so that citizens of Spokane gain an understanding of trends in their local economy. The data is organized into key economic indicators that can provide an at-a-glace snapshot of economic performance.
 
-Here is a list of the tech and software I have experience with  
-
-
-Big projects I've completed include
-
-[Senior design project](https://spokaneeconomicdashboard.herokuapp.com) for [Greater Spokane Inc.](https://greaterspokane.org). Myself and 3 other students created a web application that consumes economic data and visualizes it in a digestable format so that citizens of Spokane gain an understanding of trends in their local economy. The data is organized into key economic indicators that can provide an at-a-glace snapshot of economic performance.
-
-Im currently working on ...  
-
-A Lacrosse statistics and team management platform using Python/FastAPI, MySQL, and Redis
-
-
-
+I'm currently working on ...  
+- A Lacrosse statistics and team management platform using Python/FastAPI, MySQL, and Redis
+- A K3s home lab for self-hosting side projects and home services.
+- A blog service on the home lab for posting things that nobody wants to hear!
